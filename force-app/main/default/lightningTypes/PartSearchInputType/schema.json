@@ -1,0 +1,5 @@
+{
+    "title": "Part Search Input Schema",
+    "description": "Schema for Part Search Request",
+    "lightning:type": "@apexClassType/c__PartOrderController$PartSearchCriteria"
+}

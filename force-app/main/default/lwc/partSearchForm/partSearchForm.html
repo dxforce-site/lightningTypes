@@ -1,0 +1,25 @@
+<template>
+    <div class="slds-box slds-theme_default">
+        <h3 class="slds-text-heading_small slds-m-bottom_medium">📦 部品検索</h3>
+        <lightning-combobox
+            name="category"
+            label="カテゴリ"
+            value={category}
+            placeholder="カテゴリを選択"
+            options={categoryOptions}
+            onchange={handleChange}
+            class="slds-m-bottom_small"
+            read-only={readOnly}>
+        </lightning-combobox>
+        
+        <lightning-input
+            type="text"
+            name="keyword"
+            label="キーワード"
+            value={keyword}
+            placeholder="型番または名称"
+            onchange={handleChange}
+            read-only={readOnly}>
+        </lightning-input>
+    </div>
+</template>

@@ -1,0 +1,5 @@
+{
+    "title": "Part Inventory Output Schema",
+    "description": "Schema for Part Inventory Result",
+    "lightning:type": "@apexClassType/c__PartOrderController$PartInventoryResult"
+}
